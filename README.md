@@ -9,7 +9,7 @@ Gives each workspace in [Orca](https://orca.dev) its own sandbox in the cloud. Y
 3. In Orca, turn on **Cloud VM** under **Settings → Experimental**.
 4. Under **Plugins**, search for Crablet and install it. Or add `https://github.com/crablethq/orca-plugin` under **Add plugin → From a Git URL**.
 
-Then create a workspace for a repository on GitHub, and choose **Per-Workspace Environment → Crablet** under **Run on**.
+Then create a workspace for a repository on GitHub. Open the menu with your computer's name under the text box, and choose **Per-Workspace Environment → Crablet**. If there is no such menu, look under **Settings → Experimental → Cloud VM**: Crablet is in the list of recipes there once the plugin is on.
 
 To start workspaces from a copy of a sandbox, run this in the folder of the repository:
 
