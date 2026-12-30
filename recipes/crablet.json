@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "crablet",
   "name": "Crablet",
-  "description": "A Linux sandbox in the cloud for this workspace.",
+  "description": "A sandbox in the cloud for this workspace.",
   "checkoutMode": "provisioned-root",
   "create": "crablet orca create",
   "suspend": "crablet orca suspend",

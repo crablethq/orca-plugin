@@ -4,14 +4,15 @@
   "execution": "declarative",
   "id": "crablet",
   "name": "Crablet",
-  "version": "0.1.0",
-  "description": "Gives each workspace its own Linux sandbox in the cloud, which you can pause, resume and copy with everything that runs in it. Needs a Crablet account and the crablet command.",
+  "version": "0.1.1",
+  "description": "Gives each workspace its own sandbox in the cloud, which you can pause, resume and copy with everything that runs in it. Needs a Crablet account and the crablet command.",
   "author": {
     "name": "Crablet",
     "url": "https://crablet.dev"
   },
   "homepage": "https://docs.crablet.dev/guides/coding-agents",
   "license": "MIT",
+  "icon": "images/icon.png",
   "cover": {
     "path": "images/cover.png",
     "alt": "A pixel art crab at a computer, under the words: A sandbox for every workspace."
