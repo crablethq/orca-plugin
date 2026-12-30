@@ -6,12 +6,37 @@
   "name": "Crablet",
   "version": "0.1.0",
   "description": "Gives each workspace its own Linux sandbox in the cloud, which you can pause, resume and copy with everything that runs in it. Needs a Crablet account and the crablet command.",
-  "author": { "name": "Crablet", "url": "https://crablet.dev" },
+  "author": {
+    "name": "Crablet",
+    "url": "https://crablet.dev"
+  },
   "homepage": "https://docs.crablet.dev/guides/coding-agents",
   "license": "MIT",
-  "engines": { "orca": ">=1.4.246" },
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "A pixel art crab at a computer, under the words: A sandbox for every workspace."
+  },
+  "screenshots": [
+    {
+      "path": "images/run-on.png",
+      "alt": "Orca's Run on menu, open at Per-Workspace Environment, with Crablet to choose",
+      "caption": "Choose Crablet when you create a workspace"
+    },
+    {
+      "path": "images/workspace.png",
+      "alt": "An Orca workspace with a terminal and the files of a project in a Crablet sandbox",
+      "caption": "A copy of a sandbox, with its server still running"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.246"
+  },
   "contributes": {
-    "vmRecipes": [{ "path": "recipes/crablet.json" }]
+    "vmRecipes": [
+      {
+        "path": "recipes/crablet.json"
+      }
+    ]
   },
   "capabilities": []
 }

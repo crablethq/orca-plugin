@@ -1,13 +1,13 @@
 # Crablet for Orca
 
-Gives each workspace in [Orca](https://orca.dev) its own Linux sandbox in the cloud. You can pause it, resume it, and start new workspaces from a copy of a sandbox where your project already runs.
+Gives each workspace in [Orca](https://orca.dev) its own sandbox in the cloud. You can pause it, resume it, and start new workspaces from a copy of a sandbox where your project already runs.
 
 ## Set it up
 
 1. Install the [`crablet` command](https://docs.crablet.dev/sdks/cli) and sign in with `crablet login`.
 2. Run `crablet orca setup`. It lets Orca connect to your sandboxes over SSH.
 3. In Orca, turn on **Cloud VM** under **Settings → Experimental**.
-4. Under **Plugins → Add plugin → From a Git URL**, add `https://github.com/crablethq/orca-plugin`.
+4. Under **Plugins**, search for Crablet and install it. Or add `https://github.com/crablethq/orca-plugin` under **Add plugin → From a Git URL**.
 
 Then create a workspace for a repository on GitHub, and choose **Per-Workspace Environment → Crablet** under **Run on**.
 
