@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "crablet",
+  "name": "Crablet",
+  "version": "0.1.0",
+  "description": "Gives each workspace its own Linux sandbox in the cloud, which you can pause, resume and copy with everything that runs in it. Needs a Crablet account and the crablet command.",
+  "author": { "name": "Crablet", "url": "https://crablet.dev" },
+  "homepage": "https://docs.crablet.dev/guides/coding-agents",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.246" },
+  "contributes": {
+    "vmRecipes": [{ "path": "recipes/crablet.json" }]
+  },
+  "capabilities": []
+}

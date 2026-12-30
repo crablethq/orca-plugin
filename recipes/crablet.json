@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "crablet",
+  "name": "Crablet",
+  "description": "A Linux sandbox in the cloud for this workspace.",
+  "checkoutMode": "provisioned-root",
+  "create": "crablet orca create",
+  "suspend": "crablet orca suspend",
+  "resume": "crablet orca resume",
+  "destroy": "crablet orca destroy"
+}
